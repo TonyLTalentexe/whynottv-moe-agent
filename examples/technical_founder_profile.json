@@ -1,0 +1,69 @@
+{
+  "guest": {
+    "name": "Example Technical Founder",
+    "field": "AI infrastructure / developer tools",
+    "known_labels": ["open source project", "compiler", "startup", "edge deployment"]
+  },
+  "duration_minutes": 90,
+  "target_audience": "technical founders, AI builders, and product-minded researchers",
+  "materials": [
+    {
+      "id": "m001",
+      "title": "Public bio summary",
+      "summary": "The guest created an open source compiler project, later built a startup around deployment infrastructure, and now works on edge AI systems."
+    }
+  ],
+  "axis_hint": {
+    "primary": "person-activated technical interview",
+    "secondary": "work mechanism and choice nodes"
+  },
+  "forbidden": [
+    "Do not assume the startup was the inevitable outcome of the open source project.",
+    "Do not assume early childhood motivations without evidence.",
+    "Do not describe commercial outcomes as success or failure without verification."
+  ],
+  "verification": [
+    "Current status of the startup and product line.",
+    "Exact role boundary between the open source community and the company.",
+    "Latest deployment metrics or customer claims."
+  ],
+  "seed_questions": {
+    "identity": [
+      "If we remove project names, company titles, and public labels, what problem have you been moving toward across these years?"
+    ],
+    "early_reward": [
+      "Public material leaves your earlier self almost invisible. What was the first scene where building systems gave you a strong reward?"
+    ],
+    "choice_node": [
+      "When the open source project started gaining attention, why did you choose to turn it into an organization instead of keeping it as a research or community project?"
+    ],
+    "work_scene": [
+      "Go back to the first version of the compiler project. What concrete bottleneck made you feel existing tools were not enough?"
+    ],
+    "mechanism": [
+      "What actually made the project work: the abstraction, the performance, the community, the documentation, or the timing?"
+    ],
+    "concept_boundary": [
+      "When people say edge deployment, which part of that phrase is most misleading?"
+    ],
+    "organization": [
+      "What has to stay open in the ecosystem, and what has to become a company asset?"
+    ],
+    "commercial_reality": [
+      "Where did the ideal open source path first collide with customers, support burden, or distribution?"
+    ],
+    "update_failure": [
+      "What belief about developers, infrastructure, or startups did reality force you to revise?"
+    ],
+    "value_function": [
+      "If your current thesis about edge AI is wrong, where is it most likely wrong, and how would you detect that early?"
+    ]
+  },
+  "backup_questions": [
+    {
+      "text": "Is this category more constrained by model quality, deployment cost, developer experience, or organizational trust?",
+      "trigger": "The guest starts discussing market bottlenecks.",
+      "risk": "Good tension, but may become too abstract for the main chain."
+    }
+  ]
+}
